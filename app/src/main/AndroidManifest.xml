@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <uses-permission android:name="android.permission.INTERNET" />\n    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <application
         android:allowBackup="false"
-        android:icon="@drawable/cartmarket_launcher"
-        android:roundIcon="@drawable/cartmarket_launcher"
-        android:label="카트마켓"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:label="네모마켓"
         android:supportsRtl="true"
         android:theme="@style/Theme.CartMarket"
         android:usesCleartextTraffic="false">
