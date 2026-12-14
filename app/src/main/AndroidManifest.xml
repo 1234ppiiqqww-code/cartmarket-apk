@@ -4,8 +4,8 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <application
         android:allowBackup="false"
-        android:icon="@drawable/ic_launcher"
-        android:roundIcon="@drawable/ic_launcher"
+        android:icon="@drawable/nemomarket_logo"
+        android:roundIcon="@drawable/nemomarket_logo"
         android:label="네모마켓"
         android:supportsRtl="true"
         android:theme="@style/Theme.CartMarket"
